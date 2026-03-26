@@ -1,0 +1,61 @@
+# Pitchr.ai
+
+> AI-enhanced PR and strategic communications for financial services and fintech leaders.
+
+Pitchr.ai is a PR and strategic communications consultancy built specifically for financial services and fintech. We combine AI-enhanced workflows with senior-level expertise to deliver a more diverse, more efficient, and more effective communications program. Our clients span fintech, payments, banking, capital markets, and asset management - from growth-stage startups building their first communications program to established firms repositioning for new markets. Clients are based across the U.S., U.K., and Europe.
+
+Our guiding principle: technology serves strategy, not the other way around. Senior strategists drive every deliverable, applying judgment and industry experience that AI alone cannot replicate.
+
+## Why Pitchr.ai
+
+- Senior strategic counsel at every touchpoint - no junior execution behind senior rates
+- AI-enhanced efficiency that frees time for high-value strategy and relationship building
+- Holistic visibility across traditional media, LinkedIn, podcasts, newsletters, speaking opportunities, and AI search
+- Business outcomes over vanity metrics - investor meetings, deals closed, talent recruited, speaking opportunities won
+- Outcome-based pricing with clear KPIs and no surprise overages
+
+## Services
+
+- [Founder Communications](https://www.pitchr-ai.com/services): Transforms leaders into recognized industry authorities through authentic thought leadership across platforms and channels.
+- [Brand Communications](https://www.pitchr-ai.com/services): Comprehensive corporate communications program adapting traditional brand messaging to today's fragmented media landscape through strategic narrative development and multi-channel execution.
+- [Specialized Mandate](https://www.pitchr-ai.com/services): Collaborative advisory service working alongside existing agency relationships to provide specialized expertise in emerging media platforms, AI search strategy, and media intelligence and measurement.
+- [Fractional Head of Communications](https://www.pitchr-ai.com/services): The communications partner fintech founders need - strategy that supports fundraising, client acquisition, and growth.
+
+Service components include: Traditional Media Relations, Messaging and Positioning, Media Training, New Media Channels, Thought Leadership, Awards, Events, Measurement and Reporting, Content Creator and Influencer Relations, Fundraise Communications, SEO / GEO Strategy, and Media Partnership Strategy.
+
+## Technology
+
+- [Technology Overview](https://www.pitchr-ai.com/technology): Pitchr.ai deploys AI and automation tools across three workflow stages - Automate, Ideate, and Create.
+- Automate: Call recording, transcription, smart task management, and automated news monitoring with client-specific pitch recommendations.
+- Ideate: Media list building, speaking opportunity identification, trend analysis, and continuous competitive intelligence.
+- Create: AI-generated first drafts of strategies, press releases, thought leadership articles, and pitch materials - every piece reviewed by senior strategists for coherence, voice, and regulatory sensitivity.
+- [AI Writing Scoring Chart](https://www.pitchr-ai.com/ai-writing-scoring): Pitchr.ai's framework for evaluating AI-assisted content quality.
+
+Tools used: Anthropic, OpenAI, Google Gemini, Fireflies.ai, Yoodli, Zapier.
+
+## Insights
+
+- [How to Choose the Right PR Agency for Your Fintech Company](https://www.pitchr-ai.com/insights/choosetherightfintechpragency): Guide for fintech companies evaluating PR agency partners.
+- [When Stablecoin FOMO Results in Misfire Communication](https://www.pitchr-ai.com/insights/when-stablecoin-fomo-results-in-misfire-communication): Analysis of communication missteps in the stablecoin space.
+- [What FT Alphaville's Substack Launch Says About Reaching New Audiences](https://www.pitchr-ai.com/insights/what-ft-alphavilles-substack-launch-says-about-reaching-new-audiences): Commentary on new media economics and audience strategy.
+- [All Insights](https://www.pitchr-ai.com/insights): Industry commentary, fintech PR analysis, and new media economics.
+
+## About
+
+Pitchr.ai was founded by Sam Barber, who formerly led Cognito's Fintech business working with startups and large companies, becoming a trusted partner to founders and communications executives. Sam brings 15 years of fintech communications experience.
+
+- [About Us](https://www.pitchr-ai.com/about): Company background, team, and approach.
+
+## Getting Started
+
+- [Get Started](https://www.pitchr-ai.com/get-started): Begin a conversation about your communications needs.
+- [Services](https://www.pitchr-ai.com/services): Explore available programs and service components.
+- [Technology](https://www.pitchr-ai.com/technology): Learn how Pitchr.ai uses AI to deliver faster, smarter communications.
+- [Insights](https://www.pitchr-ai.com/insights): Read industry commentary and fintech PR analysis.
+
+## Company
+
+- [Home](https://www.pitchr-ai.com/): Overview of Pitchr.ai and core positioning.
+- [Privacy Policy](https://www.pitchr-ai.com/privacy-policy): Legal and privacy information.
+- [Terms](https://www.pitchr-ai.com/terms): Terms of use.
+
